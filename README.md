@@ -3,8 +3,6 @@
 <div align="center">
 
 <a href="https://prathamesh-kulkarni-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-BEF264?style=for-the-badge&logo=vercel&logoColor=0B0B1E" alt="Portfolio" /></a>
-<a href="https://portfolio-dark-virid.vercel.app/"><img src="https://img.shields.io/badge/Dark_Site-0A0A18?style=for-the-badge&logo=vercel&logoColor=BEF264" alt="Dark portfolio" /></a>
-<a href="https://portfolio-3d-rho-seven.vercel.app/"><img src="https://img.shields.io/badge/3D_Site-6366F1?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D portfolio" /></a>
 <a href="https://www.linkedin.com/in/prathameshkulkarni2k4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:prathameshkulkarni22092004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://leetcode.com/u/PrathameshKulkarni2k4/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
@@ -16,23 +14,20 @@
 
 **Full-stack & AI engineer — Software Developer at [Xperate](https://www.linkedin.com/company/xperate), Pune.**
 
-I build full-stack products with the MERN stack and wire in machine learning where it actually earns its place. B.Tech in Computer Science (DKTE, 2026), GATE 2025 qualified, 200+ problems on LeetCode. I care about systems that ship: clean APIs, real-time data, and interfaces people can actually use.
+I build full-stack products with the MERN stack and wire in machine learning where it actually earns its place. B.Tech in Computer Science (DKTE, 2026), GATE 2025 qualified.
+
+<sub>**10 projects shipped · 5 live demos · 1 registered design (India) · 200+ LeetCode**</sub>
 
 <br/>
 
 ## 🔨 Building right now
 
-- **🧪 [flakeguard](https://github.com/PrathameshKulkarni2k4/flakeguard)** — an open-source CLI that finds the tests which randomly pass and fail, ranks them by how unreliable they are, and quarantines the known ones. Reads JUnit XML, TAP and Jest reports, so it works in any language.
-  <sub>`Python` · `CLI` · `GitHub Actions` · MIT, on PyPI — **[Read the repo](https://github.com/PrathameshKulkarni2k4/flakeguard)**</sub>
-
-- **🎬 [CineMatch](https://github.com/PrathameshKulkarni2k4/cinematch)** — a content-based movie recommender with a streaming-style UI. Ranks **4,806 titles** by similarity across genres, keywords, cast and crew, with posters, official trailers and where-to-watch.
-  <sub>`JavaScript` · `TMDB API` · `Cosine similarity` — **[▶ Open the live demo](https://prathameshkulkarni2k4.github.io/cinematch/)**</sub>
-
-- **🧾 [TiffinSplit](https://github.com/PrathameshKulkarni2k4/tiffinsplit)** — a meal-cost sharing app that settles shared group expenses fairly, built type-safe end to end.
-  <sub>`TypeScript` · `Next.js` · `Supabase (PostgreSQL)` · `Vitest` — **[▶ Open the live demo](https://tiffinsplit.vercel.app)**</sub>
-
-- **🏠 [RoomBuddy](https://github.com/PrathameshKulkarni2k4/room-booking-system)** — a PG room-booking platform for students and owners, with real-time availability pushed over Socket.IO and JWT role-based access.
-  <sub>`MongoDB` · `Express` · `React` · `Socket.IO` — **[▶ Open the live demo](https://roombuddyforstudent.vercel.app/)**</sub>
+| | Project | What it does | Stack | |
+| :---: | :--- | :--- | :--- | :--- |
+| 🧪 | **[flakeguard](https://github.com/PrathameshKulkarni2k4/flakeguard)** | Finds the tests that randomly pass and fail, ranks them by how unreliable they are, and quarantines the known ones — reads JUnit XML, TAP and Jest reports | Python · CLI · GitHub Actions | [repo](https://github.com/PrathameshKulkarni2k4/flakeguard) |
+| 🎬 | **[CineMatch](https://github.com/PrathameshKulkarni2k4/cinematch)** | Content-based movie recommender — ranks **4,806 titles** by similarity across genres, keywords, cast and crew, with posters, trailers and where-to-watch | JavaScript · TMDB API · cosine similarity | [live](https://prathameshkulkarni2k4.github.io/cinematch/) |
+| 🧾 | **[TiffinSplit](https://github.com/PrathameshKulkarni2k4/tiffinsplit)** | Meal-cost sharing app that settles group expenses fairly — type-safe end to end, typed DB, SSR auth | TypeScript · Next.js · Supabase (PostgreSQL) · Vitest | [live](https://tiffinsplit.vercel.app) |
+| 🏠 | **[RoomBuddy](https://github.com/PrathameshKulkarni2k4/room-booking-system)** | PG room-booking platform for students and owners — real-time availability over Socket.IO, JWT role-based access | MongoDB · Express · React · Socket.IO | [live](https://roombuddyforstudent.vercel.app/) |
 
 <br/>
 
@@ -45,7 +40,7 @@ I build full-stack products with the MERN stack and wire in machine learning whe
 | **[Ekagra](https://github.com/PrathameshKulkarni2k4/ekagra)** | एकाग्र — an Android focus timer with real app blocking: Flutter UI over a native Kotlin blocking engine | Flutter · Kotlin |
 | **[doccheck](https://github.com/PrathameshKulkarni2k4/doccheck)** | Checks that documentation still tells the truth about the code — paths, links, headings, commands. Deterministic, offline, any language | Python · CLI |
 | **[MLOps Production Hub](https://github.com/PrathameshKulkarni2k4/mlops-production-hub)** | My MLOps track — reproducible pipelines for taking a model from notebook to production | Python · uv · Make |
-| **[Freefall](https://github.com/PrathameshKulkarni2k4/freefall)** | Open-source contributions on the Windows side: UI Automation that types into a background window without stealing focus | Rust · Windows UI Automation |
+| **[Freefall](https://github.com/PrathameshKulkarni2k4/freefall)** | Open-source contributions on the Windows side — UI Automation that types into a background window without stealing focus | Rust · Windows UI Automation |
 
 <sub>→ **[Browse all repositories](https://github.com/PrathameshKulkarni2k4?tab=repositories)**</sub>
 
@@ -88,20 +83,10 @@ I build full-stack products with the MERN stack and wire in machine learning whe
 
 <br/>
 
-## 🧭 Around the web
-
-| | |
-| :--- | :--- |
-| **Portfolio** | [prathamesh-kulkarni-portfolio.vercel.app](https://prathamesh-kulkarni-portfolio.vercel.app/) — the main one |
-| **Dark site** | [portfolio-dark-virid.vercel.app](https://portfolio-dark-virid.vercel.app/) — a *Dark* (Netflix guide) style scroll site, built from scratch |
-| **3D site** | [portfolio-3d-rho-seven.vercel.app](https://portfolio-3d-rho-seven.vercel.app/) — a walkable neon plaza (three.js + Rapier) |
-
-<br/>
-
 <div align="center">
 
 **Open to talking about interesting problems, collaborations and good teams.**
 
-<a href="mailto:prathameshkulkarni22092004@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/prathameshkulkarni2k4/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://prathamesh-kulkarni-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://leetcode.com/u/PrathameshKulkarni2k4/">LeetCode</a>
+<a href="mailto:prathameshkulkarni22092004@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/prathameshkulkarni2k4/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://leetcode.com/u/PrathameshKulkarni2k4/">LeetCode</a>
 
 </div>
